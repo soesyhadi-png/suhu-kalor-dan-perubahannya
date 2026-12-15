@@ -1,0 +1,6 @@
+{
+  "name": "Lab Kalor IPA — SMP Negeri 10 Jember",
+  "description": "Media pembelajaran interaktif IPA Kelas 7 Fase D tentang Reaksi Endoterm, Eksoterm, Suhu, Pemuaian, dan Kalor dengan simulasi slider aktivitas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
